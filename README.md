@@ -1,6 +1,6 @@
 <p align="center">
   <a>
-    <img alt="Saturn logo" src="public/Saturn.png" width="130">
+    <img alt="Saturn logo" src="public/Saturn.png" width="136">
   </a>
 </p>
 
@@ -35,7 +35,7 @@
 
 ## What is Saturn?
 
-**Saturn** is a local-first semantic code graph server built for AI coding agents. It parses your codebase using Tree sitter, builds a rich knowledge graph in SQLite, and exposes structured tools via the **Model Context Protocol (MCP)**.
+**Saturn** is a local first semantic code graph server built for AI coding agents. It parses your codebase using Tree sitter, builds a rich knowledge graph in SQLite, and exposes structured tools via the **Model Context Protocol (MCP)**.
 
 It works with:
 
@@ -62,15 +62,15 @@ It works with:
 ### 1. Clone & Install
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/arijiiiitttt/saturn
 cd saturn
-npm install
+bun install
 ```
 
 ### 2. Run Saturn
 
 ```bash
-npm start
+bun start
 # or
 node src/index.js
 ```
