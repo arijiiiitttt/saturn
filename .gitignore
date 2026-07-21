@@ -16,6 +16,8 @@ pnpm-debug.log*
 .saturn.db
 *.sqlite
 *.sqlite3
+.saturn.db-shm
+.saturn.db-wal
 .db-shm
 .db-wal
 
