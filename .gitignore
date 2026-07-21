@@ -1,79 +1,48 @@
-# Dependencies
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
+bun.lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
 
-# Environment & Secrets
+# Environment
 .env
 .env.local
-.env.production
-.env.development
+.env.*.local
 
-# Database
-*.db
+# Saturn Database 
 .saturn.db
-*.sqlite
-*.sqlite3
 .saturn.db-shm
 .saturn.db-wal
-.db-shm
-.db-wal
+*.db
+*.sqlite
+*.sqlite3
 
 # Logs
-logs/
 *.log
+logs/
 
-# Runtime data
-pids/
-*.pid
-*.seed
-*.pid.lock
-
-# Coverage directory used by tools like istanbul
-coverage/
-*.lcov
-
-# OS generated files
+# OS & Editor
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# IDE & Editor files
 .vscode/
 .idea/
 *.swp
-*.swo
 *~
-.project
-.classpath
-.settings/
+Thumbs.db
 
-# Build outputs
+# Build & Temp
 dist/
 build/
 out/
-
-# Cloudflare Tunnel
-.cloudflared/
-
-# Temporary files
 .tmp/
 temp/
-tmp/
 
-# Docker
-.docker/
-.dockerignore
+# Coverage & Debug
+coverage/
+.nyc_output/
 
-# Optional: Large files
+# Cloudflare
+.cloudflared/
+
+# Optional large files
 *.zip
 *.tar.gz
-
-# Saturn specific
-index-complete
